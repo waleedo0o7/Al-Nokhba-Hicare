@@ -1,0 +1,161 @@
+/* Hi-Care Elite Hospital — Design System Tokens (Phase 08)
+   Derived from the official green-shifted teal hospital logo.
+   Purple and orange exist strictly inside the logo asset only. */
+
+:root {
+  /* ========================================================================
+     1. Color Scales (50 -> 900, Light -> Dark)
+     ======================================================================== */
+
+  /* Primary (Green-Shifted Teal) */
+  --hc-primary-50: #eef7f5;
+  --hc-primary-100: #ddf1ee;
+  --hc-primary-200: #b3dfd9;
+  --hc-primary-300: #7ac7be;
+  --hc-primary-400: #39a69a;
+  --hc-primary-500: #0f7e72;
+  --hc-primary-600: #005248;
+  --hc-primary-700: #00463e;
+  --hc-primary-800: #003d36;
+  --hc-primary-900: #002924;
+
+  /* Secondary (Vibrant Medical Teal) */
+  --hc-secondary-50: #edfaf9;
+  --hc-secondary-100: #d1f3f0;
+  --hc-secondary-200: #9fe5df;
+  --hc-secondary-300: #63d1c8;
+  --hc-secondary-400: #28bbb0;
+  --hc-secondary-500: #00a59b;
+  --hc-secondary-600: #00877e;
+  --hc-secondary-700: #006b64;
+  --hc-secondary-800: #00524d;
+  --hc-secondary-900: #003835;
+
+  /* Neutral (Teal-Tinted Slate) */
+  --hc-neutral-50: #f9fcfb;
+  --hc-neutral-100: #f2f7f6;
+  --hc-neutral-200: #d7e7e4;
+  --hc-neutral-300: #b9ceca;
+  --hc-neutral-400: #8da5a1;
+  --hc-neutral-500: #5e726f;
+  --hc-neutral-600: #455855;
+  --hc-neutral-700: #314240;
+  --hc-neutral-800: #243331;
+  --hc-neutral-900: #141f1e;
+
+  /* Success (Medical Leaf / Green) */
+  --hc-success-50: #f1faea;
+  --hc-success-100: #ddf3cb;
+  --hc-success-200: #bbe59a;
+  --hc-success-300: #95d466;
+  --hc-success-400: #7ac143;
+  --hc-success-500: #4a9e32;
+  --hc-success-600: #1b7a43;
+  --hc-success-700: #156135;
+  --hc-success-800: #104b29;
+  --hc-success-900: #09301a;
+
+  /* Warning (Clinical Amber) */
+  --hc-warning-50: #fef8ec;
+  --hc-warning-100: #fdecc8;
+  --hc-warning-200: #fbd78d;
+  --hc-warning-300: #f5bc4d;
+  --hc-warning-400: #e59a1a;
+  --hc-warning-500: #c97e04;
+  --hc-warning-600: #b76e00;
+  --hc-warning-700: #8a5300;
+  --hc-warning-800: #6b3f00;
+  --hc-warning-900: #4a2b00;
+
+  /* Danger / Emergency (Strictly for emergency & critical errors) */
+  --hc-danger-50: #fdecee;
+  --hc-danger-100: #fad4d8;
+  --hc-danger-200: #f4a9b0;
+  --hc-danger-300: #ec7682;
+  --hc-danger-400: #e24756;
+  --hc-danger-500: #d92332;
+  --hc-danger-600: #b81b28;
+  --hc-danger-700: #941520;
+  --hc-danger-800: #731019;
+  --hc-danger-900: #4f0a11;
+
+  /* ========================================================================
+     2. Semantic Aliases
+     ======================================================================== */
+
+  --brand-primary: var(--hc-primary-600);
+  --brand-dark: var(--hc-primary-800);
+  --brand-secondary: var(--hc-secondary-500);
+  --brand-leaf: var(--hc-success-400);
+  --brand-light: var(--hc-primary-100);
+  --brand-pale: var(--hc-primary-50);
+  --page-bg: var(--hc-neutral-50);
+  --surface: #ffffff;
+  --heading: #004a42;
+  --body: var(--hc-neutral-800);
+  --muted: var(--hc-neutral-500);
+  --border: var(--hc-neutral-200);
+  --emergency: var(--hc-danger-500);
+
+  --hc-color-primary: var(--brand-primary);
+  --hc-color-dark: var(--brand-dark);
+  --hc-color-secondary: var(--brand-secondary);
+  --hc-color-leaf: var(--brand-leaf);
+  --hc-color-teal-light: var(--brand-light);
+  --hc-color-teal-pale: var(--brand-pale);
+  --hc-color-bg-page: var(--page-bg);
+  --hc-color-surface: var(--surface);
+  --hc-color-text-heading: var(--heading);
+  --hc-color-text-body: var(--body);
+  --hc-color-text-muted: var(--muted);
+  --hc-color-border: var(--border);
+  --hc-color-emergency: var(--emergency);
+
+  /* ========================================================================
+     3. Typography & Containers
+     ======================================================================== */
+
+  --hc-font-sans: var(--font-tajawal), system-ui, -apple-system, sans-serif;
+
+  --hc-text-h1: clamp(1.75rem, 2.5vw + 1rem, 3rem);
+  --hc-text-h2: clamp(1.5rem, 1.4vw + 1rem, 2.25rem);
+  --hc-text-h3: 1.25rem;
+  --hc-text-h4: 1.125rem;
+  --hc-text-body: 1rem;
+  --hc-text-muted: 0.875rem;
+  --hc-text-eyebrow: 0.8125rem;
+
+  --hc-container-fluid: 100%;
+  --hc-container-max: 1536px;
+  --hc-container-default: 1536px;
+  --hc-container-xl: 1280px;
+  --hc-container-md: 960px;
+  --hc-container-sm: 680px;
+
+  /* ========================================================================
+     4. Radii, Soft Dark-Teal Shadows, Transitions & Z-Index
+     ======================================================================== */
+
+  --hc-radius-sm: 0.5rem;
+  --hc-radius-md: 0.75rem;
+  --hc-radius-lg: 1rem;
+  --hc-radius-xl: 1.5rem;
+  --hc-radius-card: 1rem;
+  --hc-radius-pill: 9999px;
+
+  --hc-shadow-soft: 0 4px 20px -2px rgb(0 82 72 / 0.06);
+  --hc-shadow-card: 0 4px 20px -2px rgb(0 82 72 / 0.06);
+  --hc-shadow-elevated: 0 16px 40px -8px rgb(0 61 54 / 0.14);
+  --hc-shadow-focus: 0 0 0 3px rgb(0 165 155 / 0.35);
+
+  --hc-duration-fast: 180ms;
+  --hc-duration-base: 220ms;
+  --hc-ease-standard: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --hc-transition-fast: 180ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --hc-transition-base: 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  --hc-z-base: 0;
+  --hc-z-sticky: 30;
+  --hc-z-toast: 50;
+  --hc-z-modal: 60;
+}

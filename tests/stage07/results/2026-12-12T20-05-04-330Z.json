@@ -1,0 +1,3654 @@
+[
+  {
+    "kind": "configuration",
+    "browser": "Chrome/158.0.8127.109",
+    "node": "v24.13.0",
+    "base": "http://127.0.0.1:3000",
+    "testWrites": false,
+    "expectsVerified": false,
+    "doctorSlug": "dr-ahmed-elmansouri",
+    "departmentSlug": "cardiology",
+    "mode": "all"
+  },
+  {
+    "kind": "route",
+    "width": 360,
+    "locale": "ar",
+    "path": "/ar",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 360,
+    "scrollWidth": 360,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar"
+    ],
+    "ar": [
+      "/ar"
+    ],
+    "en": [
+      "/en"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 360,
+    "locale": "ar",
+    "path": "/ar/about",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 360,
+    "scrollWidth": 360,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/about"
+    ],
+    "ar": [
+      "/ar/about"
+    ],
+    "en": [
+      "/en/about"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 360,
+    "locale": "ar",
+    "path": "/ar/departments",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 360,
+    "scrollWidth": 360,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/departments"
+    ],
+    "ar": [
+      "/ar/departments"
+    ],
+    "en": [
+      "/en/departments"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 360,
+    "locale": "ar",
+    "path": "/ar/departments/cardiology",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 360,
+    "scrollWidth": 360,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/departments/cardiology"
+    ],
+    "ar": [
+      "/ar/departments/cardiology"
+    ],
+    "en": [
+      "/en/departments/cardiology"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 360,
+    "locale": "ar",
+    "path": "/ar/doctors",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 360,
+    "scrollWidth": 360,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/doctors"
+    ],
+    "ar": [
+      "/ar/doctors"
+    ],
+    "en": [
+      "/en/doctors"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 360,
+    "locale": "ar",
+    "path": "/ar/doctors/dr-ahmed-elmansouri",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 360,
+    "scrollWidth": 360,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/doctors/dr-ahmed-elmansouri"
+    ],
+    "ar": [
+      "/ar/doctors/dr-ahmed-elmansouri"
+    ],
+    "en": [
+      "/en/doctors/dr-ahmed-elmansouri"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 360,
+    "locale": "ar",
+    "path": "/ar/services",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 360,
+    "scrollWidth": 360,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/services"
+    ],
+    "ar": [
+      "/ar/services"
+    ],
+    "en": [
+      "/en/services"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 360,
+    "locale": "ar",
+    "path": "/ar/booking",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 360,
+    "scrollWidth": 360,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/booking"
+    ],
+    "ar": [
+      "/ar/booking"
+    ],
+    "en": [
+      "/en/booking"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 360,
+    "locale": "ar",
+    "path": "/ar/emergency",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 360,
+    "scrollWidth": 360,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/emergency"
+    ],
+    "ar": [
+      "/ar/emergency"
+    ],
+    "en": [
+      "/en/emergency"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 360,
+    "locale": "ar",
+    "path": "/ar/articles",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 360,
+    "scrollWidth": 360,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/articles"
+    ],
+    "ar": [
+      "/ar/articles"
+    ],
+    "en": [
+      "/en/articles"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 360,
+    "locale": "ar",
+    "path": "/ar/articles/preventive-heart-checkup-guide",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 360,
+    "scrollWidth": 360,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/articles/preventive-heart-checkup-guide"
+    ],
+    "ar": [
+      "/ar/articles/preventive-heart-checkup-guide"
+    ],
+    "en": [
+      "/en/articles/preventive-heart-checkup-guide"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 360,
+    "locale": "ar",
+    "path": "/ar/faq",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 360,
+    "scrollWidth": 360,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/faq"
+    ],
+    "ar": [
+      "/ar/faq"
+    ],
+    "en": [
+      "/en/faq"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 360,
+    "locale": "ar",
+    "path": "/ar/contact",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 360,
+    "scrollWidth": 360,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/contact"
+    ],
+    "ar": [
+      "/ar/contact"
+    ],
+    "en": [
+      "/en/contact"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 360,
+    "locale": "ar",
+    "path": "/ar/privacy",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 360,
+    "scrollWidth": 360,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": true,
+    "canonical": [
+      "/ar/privacy"
+    ],
+    "ar": [],
+    "en": [],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 360,
+    "locale": "en",
+    "path": "/en",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 360,
+    "scrollWidth": 360,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en"
+    ],
+    "ar": [
+      "/ar"
+    ],
+    "en": [
+      "/en"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 360,
+    "locale": "en",
+    "path": "/en/about",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 360,
+    "scrollWidth": 360,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/about"
+    ],
+    "ar": [
+      "/ar/about"
+    ],
+    "en": [
+      "/en/about"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 360,
+    "locale": "en",
+    "path": "/en/departments",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 360,
+    "scrollWidth": 360,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/departments"
+    ],
+    "ar": [
+      "/ar/departments"
+    ],
+    "en": [
+      "/en/departments"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 360,
+    "locale": "en",
+    "path": "/en/departments/cardiology",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 360,
+    "scrollWidth": 360,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/departments/cardiology"
+    ],
+    "ar": [
+      "/ar/departments/cardiology"
+    ],
+    "en": [
+      "/en/departments/cardiology"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 360,
+    "locale": "en",
+    "path": "/en/doctors",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 360,
+    "scrollWidth": 360,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/doctors"
+    ],
+    "ar": [
+      "/ar/doctors"
+    ],
+    "en": [
+      "/en/doctors"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 360,
+    "locale": "en",
+    "path": "/en/doctors/dr-ahmed-elmansouri",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 360,
+    "scrollWidth": 360,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/doctors/dr-ahmed-elmansouri"
+    ],
+    "ar": [
+      "/ar/doctors/dr-ahmed-elmansouri"
+    ],
+    "en": [
+      "/en/doctors/dr-ahmed-elmansouri"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 360,
+    "locale": "en",
+    "path": "/en/services",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 360,
+    "scrollWidth": 360,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/services"
+    ],
+    "ar": [
+      "/ar/services"
+    ],
+    "en": [
+      "/en/services"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 360,
+    "locale": "en",
+    "path": "/en/booking",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 360,
+    "scrollWidth": 360,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/booking"
+    ],
+    "ar": [
+      "/ar/booking"
+    ],
+    "en": [
+      "/en/booking"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 360,
+    "locale": "en",
+    "path": "/en/emergency",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 360,
+    "scrollWidth": 360,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/emergency"
+    ],
+    "ar": [
+      "/ar/emergency"
+    ],
+    "en": [
+      "/en/emergency"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 360,
+    "locale": "en",
+    "path": "/en/articles",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 360,
+    "scrollWidth": 360,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/articles"
+    ],
+    "ar": [
+      "/ar/articles"
+    ],
+    "en": [
+      "/en/articles"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 360,
+    "locale": "en",
+    "path": "/en/articles/preventive-heart-checkup-guide",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 360,
+    "scrollWidth": 360,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/articles/preventive-heart-checkup-guide"
+    ],
+    "ar": [
+      "/ar/articles/preventive-heart-checkup-guide"
+    ],
+    "en": [
+      "/en/articles/preventive-heart-checkup-guide"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 360,
+    "locale": "en",
+    "path": "/en/faq",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 360,
+    "scrollWidth": 360,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/faq"
+    ],
+    "ar": [
+      "/ar/faq"
+    ],
+    "en": [
+      "/en/faq"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 360,
+    "locale": "en",
+    "path": "/en/contact",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 360,
+    "scrollWidth": 360,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/contact"
+    ],
+    "ar": [
+      "/ar/contact"
+    ],
+    "en": [
+      "/en/contact"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 360,
+    "locale": "en",
+    "path": "/en/privacy",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 360,
+    "scrollWidth": 360,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": true,
+    "canonical": [
+      "/en/privacy"
+    ],
+    "ar": [],
+    "en": [],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 753,
+    "locale": "ar",
+    "path": "/ar",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 768,
+    "scrollWidth": 753,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar"
+    ],
+    "ar": [
+      "/ar"
+    ],
+    "en": [
+      "/en"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 753,
+    "locale": "ar",
+    "path": "/ar/about",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 768,
+    "scrollWidth": 753,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/about"
+    ],
+    "ar": [
+      "/ar/about"
+    ],
+    "en": [
+      "/en/about"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 753,
+    "locale": "ar",
+    "path": "/ar/departments",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 768,
+    "scrollWidth": 753,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/departments"
+    ],
+    "ar": [
+      "/ar/departments"
+    ],
+    "en": [
+      "/en/departments"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 753,
+    "locale": "ar",
+    "path": "/ar/departments/cardiology",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 768,
+    "scrollWidth": 753,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/departments/cardiology"
+    ],
+    "ar": [
+      "/ar/departments/cardiology"
+    ],
+    "en": [
+      "/en/departments/cardiology"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 753,
+    "locale": "ar",
+    "path": "/ar/doctors",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 768,
+    "scrollWidth": 753,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/doctors"
+    ],
+    "ar": [
+      "/ar/doctors"
+    ],
+    "en": [
+      "/en/doctors"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 753,
+    "locale": "ar",
+    "path": "/ar/doctors/dr-ahmed-elmansouri",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 768,
+    "scrollWidth": 753,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/doctors/dr-ahmed-elmansouri"
+    ],
+    "ar": [
+      "/ar/doctors/dr-ahmed-elmansouri"
+    ],
+    "en": [
+      "/en/doctors/dr-ahmed-elmansouri"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 753,
+    "locale": "ar",
+    "path": "/ar/services",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 768,
+    "scrollWidth": 753,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/services"
+    ],
+    "ar": [
+      "/ar/services"
+    ],
+    "en": [
+      "/en/services"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 753,
+    "locale": "ar",
+    "path": "/ar/booking",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 768,
+    "scrollWidth": 753,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/booking"
+    ],
+    "ar": [
+      "/ar/booking"
+    ],
+    "en": [
+      "/en/booking"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 753,
+    "locale": "ar",
+    "path": "/ar/emergency",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 768,
+    "scrollWidth": 753,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/emergency"
+    ],
+    "ar": [
+      "/ar/emergency"
+    ],
+    "en": [
+      "/en/emergency"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 753,
+    "locale": "ar",
+    "path": "/ar/articles",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 768,
+    "scrollWidth": 753,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/articles"
+    ],
+    "ar": [
+      "/ar/articles"
+    ],
+    "en": [
+      "/en/articles"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 753,
+    "locale": "ar",
+    "path": "/ar/articles/preventive-heart-checkup-guide",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 768,
+    "scrollWidth": 753,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/articles/preventive-heart-checkup-guide"
+    ],
+    "ar": [
+      "/ar/articles/preventive-heart-checkup-guide"
+    ],
+    "en": [
+      "/en/articles/preventive-heart-checkup-guide"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 753,
+    "locale": "ar",
+    "path": "/ar/faq",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 768,
+    "scrollWidth": 753,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/faq"
+    ],
+    "ar": [
+      "/ar/faq"
+    ],
+    "en": [
+      "/en/faq"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 753,
+    "locale": "ar",
+    "path": "/ar/contact",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 768,
+    "scrollWidth": 753,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/contact"
+    ],
+    "ar": [
+      "/ar/contact"
+    ],
+    "en": [
+      "/en/contact"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 753,
+    "locale": "ar",
+    "path": "/ar/privacy",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 768,
+    "scrollWidth": 753,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": true,
+    "canonical": [
+      "/ar/privacy"
+    ],
+    "ar": [],
+    "en": [],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 753,
+    "locale": "en",
+    "path": "/en",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 768,
+    "scrollWidth": 753,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en"
+    ],
+    "ar": [
+      "/ar"
+    ],
+    "en": [
+      "/en"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 753,
+    "locale": "en",
+    "path": "/en/about",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 768,
+    "scrollWidth": 753,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/about"
+    ],
+    "ar": [
+      "/ar/about"
+    ],
+    "en": [
+      "/en/about"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 753,
+    "locale": "en",
+    "path": "/en/departments",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 768,
+    "scrollWidth": 753,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/departments"
+    ],
+    "ar": [
+      "/ar/departments"
+    ],
+    "en": [
+      "/en/departments"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 753,
+    "locale": "en",
+    "path": "/en/departments/cardiology",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 768,
+    "scrollWidth": 753,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/departments/cardiology"
+    ],
+    "ar": [
+      "/ar/departments/cardiology"
+    ],
+    "en": [
+      "/en/departments/cardiology"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 753,
+    "locale": "en",
+    "path": "/en/doctors",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 768,
+    "scrollWidth": 753,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/doctors"
+    ],
+    "ar": [
+      "/ar/doctors"
+    ],
+    "en": [
+      "/en/doctors"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 753,
+    "locale": "en",
+    "path": "/en/doctors/dr-ahmed-elmansouri",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 768,
+    "scrollWidth": 753,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/doctors/dr-ahmed-elmansouri"
+    ],
+    "ar": [
+      "/ar/doctors/dr-ahmed-elmansouri"
+    ],
+    "en": [
+      "/en/doctors/dr-ahmed-elmansouri"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 753,
+    "locale": "en",
+    "path": "/en/services",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 768,
+    "scrollWidth": 753,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/services"
+    ],
+    "ar": [
+      "/ar/services"
+    ],
+    "en": [
+      "/en/services"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 753,
+    "locale": "en",
+    "path": "/en/booking",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 768,
+    "scrollWidth": 753,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/booking"
+    ],
+    "ar": [
+      "/ar/booking"
+    ],
+    "en": [
+      "/en/booking"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 753,
+    "locale": "en",
+    "path": "/en/emergency",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 768,
+    "scrollWidth": 753,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/emergency"
+    ],
+    "ar": [
+      "/ar/emergency"
+    ],
+    "en": [
+      "/en/emergency"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 753,
+    "locale": "en",
+    "path": "/en/articles",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 768,
+    "scrollWidth": 753,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/articles"
+    ],
+    "ar": [
+      "/ar/articles"
+    ],
+    "en": [
+      "/en/articles"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 753,
+    "locale": "en",
+    "path": "/en/articles/preventive-heart-checkup-guide",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 768,
+    "scrollWidth": 753,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/articles/preventive-heart-checkup-guide"
+    ],
+    "ar": [
+      "/ar/articles/preventive-heart-checkup-guide"
+    ],
+    "en": [
+      "/en/articles/preventive-heart-checkup-guide"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 753,
+    "locale": "en",
+    "path": "/en/faq",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 768,
+    "scrollWidth": 753,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/faq"
+    ],
+    "ar": [
+      "/ar/faq"
+    ],
+    "en": [
+      "/en/faq"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 753,
+    "locale": "en",
+    "path": "/en/contact",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 768,
+    "scrollWidth": 753,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/contact"
+    ],
+    "ar": [
+      "/ar/contact"
+    ],
+    "en": [
+      "/en/contact"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 753,
+    "locale": "en",
+    "path": "/en/privacy",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 768,
+    "scrollWidth": 753,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": true,
+    "canonical": [
+      "/en/privacy"
+    ],
+    "ar": [],
+    "en": [],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": []
+  },
+  {
+    "kind": "route",
+    "width": 1425,
+    "locale": "ar",
+    "path": "/ar",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 1440,
+    "scrollWidth": 1425,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar"
+    ],
+    "ar": [
+      "/ar"
+    ],
+    "en": [
+      "/en"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": [],
+    "axe": {
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "kind": "route",
+    "width": 1425,
+    "locale": "ar",
+    "path": "/ar/about",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 1440,
+    "scrollWidth": 1425,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/about"
+    ],
+    "ar": [
+      "/ar/about"
+    ],
+    "en": [
+      "/en/about"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": [],
+    "axe": {
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "kind": "route",
+    "width": 1425,
+    "locale": "ar",
+    "path": "/ar/departments",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 1440,
+    "scrollWidth": 1425,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/departments"
+    ],
+    "ar": [
+      "/ar/departments"
+    ],
+    "en": [
+      "/en/departments"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": [],
+    "axe": {
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "kind": "route",
+    "width": 1425,
+    "locale": "ar",
+    "path": "/ar/departments/cardiology",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 1440,
+    "scrollWidth": 1425,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/departments/cardiology"
+    ],
+    "ar": [
+      "/ar/departments/cardiology"
+    ],
+    "en": [
+      "/en/departments/cardiology"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": [],
+    "axe": {
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "kind": "route",
+    "width": 1425,
+    "locale": "ar",
+    "path": "/ar/doctors",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 1440,
+    "scrollWidth": 1425,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/doctors"
+    ],
+    "ar": [
+      "/ar/doctors"
+    ],
+    "en": [
+      "/en/doctors"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": [],
+    "axe": {
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "kind": "route",
+    "width": 1425,
+    "locale": "ar",
+    "path": "/ar/doctors/dr-ahmed-elmansouri",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 1440,
+    "scrollWidth": 1425,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/doctors/dr-ahmed-elmansouri"
+    ],
+    "ar": [
+      "/ar/doctors/dr-ahmed-elmansouri"
+    ],
+    "en": [
+      "/en/doctors/dr-ahmed-elmansouri"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": [],
+    "axe": {
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "kind": "route",
+    "width": 1425,
+    "locale": "ar",
+    "path": "/ar/services",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 1440,
+    "scrollWidth": 1425,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/services"
+    ],
+    "ar": [
+      "/ar/services"
+    ],
+    "en": [
+      "/en/services"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": [],
+    "axe": {
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "kind": "route",
+    "width": 1425,
+    "locale": "ar",
+    "path": "/ar/booking",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 1440,
+    "scrollWidth": 1425,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/booking"
+    ],
+    "ar": [
+      "/ar/booking"
+    ],
+    "en": [
+      "/en/booking"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": [],
+    "axe": {
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "kind": "route",
+    "width": 1425,
+    "locale": "ar",
+    "path": "/ar/emergency",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 1440,
+    "scrollWidth": 1425,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/emergency"
+    ],
+    "ar": [
+      "/ar/emergency"
+    ],
+    "en": [
+      "/en/emergency"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": [],
+    "axe": {
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "kind": "route",
+    "width": 1425,
+    "locale": "ar",
+    "path": "/ar/articles",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 1440,
+    "scrollWidth": 1425,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/articles"
+    ],
+    "ar": [
+      "/ar/articles"
+    ],
+    "en": [
+      "/en/articles"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": [],
+    "axe": {
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "kind": "route",
+    "width": 1425,
+    "locale": "ar",
+    "path": "/ar/articles/preventive-heart-checkup-guide",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 1440,
+    "scrollWidth": 1425,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/articles/preventive-heart-checkup-guide"
+    ],
+    "ar": [
+      "/ar/articles/preventive-heart-checkup-guide"
+    ],
+    "en": [
+      "/en/articles/preventive-heart-checkup-guide"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": [],
+    "axe": {
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "kind": "route",
+    "width": 1425,
+    "locale": "ar",
+    "path": "/ar/faq",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 1440,
+    "scrollWidth": 1425,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/faq"
+    ],
+    "ar": [
+      "/ar/faq"
+    ],
+    "en": [
+      "/en/faq"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": [],
+    "axe": {
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "kind": "route",
+    "width": 1425,
+    "locale": "ar",
+    "path": "/ar/contact",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 1440,
+    "scrollWidth": 1425,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/ar/contact"
+    ],
+    "ar": [
+      "/ar/contact"
+    ],
+    "en": [
+      "/en/contact"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": [],
+    "axe": {
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "kind": "route",
+    "width": 1425,
+    "locale": "ar",
+    "path": "/ar/privacy",
+    "status": 200,
+    "lang": "ar",
+    "dir": "rtl",
+    "innerWidth": 1440,
+    "scrollWidth": 1425,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": true,
+    "canonical": [
+      "/ar/privacy"
+    ],
+    "ar": [],
+    "en": [],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": [],
+    "axe": {
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "kind": "route",
+    "width": 1425,
+    "locale": "en",
+    "path": "/en",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 1440,
+    "scrollWidth": 1425,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en"
+    ],
+    "ar": [
+      "/ar"
+    ],
+    "en": [
+      "/en"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": [],
+    "axe": {
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "kind": "route",
+    "width": 1425,
+    "locale": "en",
+    "path": "/en/about",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 1440,
+    "scrollWidth": 1425,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/about"
+    ],
+    "ar": [
+      "/ar/about"
+    ],
+    "en": [
+      "/en/about"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": [],
+    "axe": {
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "kind": "route",
+    "width": 1425,
+    "locale": "en",
+    "path": "/en/departments",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 1440,
+    "scrollWidth": 1425,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/departments"
+    ],
+    "ar": [
+      "/ar/departments"
+    ],
+    "en": [
+      "/en/departments"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": [],
+    "axe": {
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "kind": "route",
+    "width": 1425,
+    "locale": "en",
+    "path": "/en/departments/cardiology",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 1440,
+    "scrollWidth": 1425,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/departments/cardiology"
+    ],
+    "ar": [
+      "/ar/departments/cardiology"
+    ],
+    "en": [
+      "/en/departments/cardiology"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": [],
+    "axe": {
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "kind": "route",
+    "width": 1425,
+    "locale": "en",
+    "path": "/en/doctors",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 1440,
+    "scrollWidth": 1425,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/doctors"
+    ],
+    "ar": [
+      "/ar/doctors"
+    ],
+    "en": [
+      "/en/doctors"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": [],
+    "axe": {
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "kind": "route",
+    "width": 1425,
+    "locale": "en",
+    "path": "/en/doctors/dr-ahmed-elmansouri",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 1440,
+    "scrollWidth": 1425,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/doctors/dr-ahmed-elmansouri"
+    ],
+    "ar": [
+      "/ar/doctors/dr-ahmed-elmansouri"
+    ],
+    "en": [
+      "/en/doctors/dr-ahmed-elmansouri"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": [],
+    "axe": {
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "kind": "route",
+    "width": 1425,
+    "locale": "en",
+    "path": "/en/services",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 1440,
+    "scrollWidth": 1425,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/services"
+    ],
+    "ar": [
+      "/ar/services"
+    ],
+    "en": [
+      "/en/services"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": [],
+    "axe": {
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "kind": "route",
+    "width": 1425,
+    "locale": "en",
+    "path": "/en/booking",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 1440,
+    "scrollWidth": 1425,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/booking"
+    ],
+    "ar": [
+      "/ar/booking"
+    ],
+    "en": [
+      "/en/booking"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": [],
+    "axe": {
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "kind": "route",
+    "width": 1425,
+    "locale": "en",
+    "path": "/en/emergency",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 1440,
+    "scrollWidth": 1425,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/emergency"
+    ],
+    "ar": [
+      "/ar/emergency"
+    ],
+    "en": [
+      "/en/emergency"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": [],
+    "axe": {
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "kind": "route",
+    "width": 1425,
+    "locale": "en",
+    "path": "/en/articles",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 1440,
+    "scrollWidth": 1425,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/articles"
+    ],
+    "ar": [
+      "/ar/articles"
+    ],
+    "en": [
+      "/en/articles"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": [],
+    "axe": {
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "kind": "route",
+    "width": 1425,
+    "locale": "en",
+    "path": "/en/articles/preventive-heart-checkup-guide",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 1440,
+    "scrollWidth": 1425,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/articles/preventive-heart-checkup-guide"
+    ],
+    "ar": [
+      "/ar/articles/preventive-heart-checkup-guide"
+    ],
+    "en": [
+      "/en/articles/preventive-heart-checkup-guide"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": [],
+    "axe": {
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "kind": "route",
+    "width": 1425,
+    "locale": "en",
+    "path": "/en/faq",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 1440,
+    "scrollWidth": 1425,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/faq"
+    ],
+    "ar": [
+      "/ar/faq"
+    ],
+    "en": [
+      "/en/faq"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": [],
+    "axe": {
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "kind": "route",
+    "width": 1425,
+    "locale": "en",
+    "path": "/en/contact",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 1440,
+    "scrollWidth": 1425,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": false,
+    "canonical": [
+      "/en/contact"
+    ],
+    "ar": [
+      "/ar/contact"
+    ],
+    "en": [
+      "/en/contact"
+    ],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": [],
+    "axe": {
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "kind": "route",
+    "width": 1425,
+    "locale": "en",
+    "path": "/en/privacy",
+    "status": 200,
+    "lang": "en",
+    "dir": "ltr",
+    "innerWidth": 1440,
+    "scrollWidth": 1425,
+    "main": 1,
+    "h1": 1,
+    "title": true,
+    "description": true,
+    "noindex": true,
+    "canonical": [
+      "/en/privacy"
+    ],
+    "ar": [],
+    "en": [],
+    "navigationLinks": 10,
+    "mainStyledNodes": 0,
+    "issue": [],
+    "axe": {
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "kind": "index",
+    "passed": true,
+    "rootStatus": 307,
+    "rootTarget": "/ar",
+    "robots": 200,
+    "blocksAdmin": true,
+    "blocksApi": true,
+    "sitemap": 200,
+    "sitemapCount": 42,
+    "absentTemplatePaths": [],
+    "privacyNoIndex": true,
+    "unexpectedPrivacy": []
+  },
+  {
+    "kind": "search",
+    "locale": "ar",
+    "width": 360,
+    "casePassed": true,
+    "all": [
+      "/ar/doctors/dr-ahmed-elmansouri",
+      "/ar/doctors/dr-sara-alkhatib",
+      "/ar/doctors/dr-khaled-nassar",
+      "/ar/doctors/dr-mona-abdelrahman"
+    ],
+    "matched": [
+      "/ar/doctors/dr-ahmed-elmansouri"
+    ],
+    "absent": [],
+    "emptyAnnounced": true,
+    "filters": [
+      "department",
+      "branch",
+      "specialty"
+    ],
+    "combined": {
+      "combination": "?department=cardiology&branch=main-branch",
+      "results": [
+        "/ar/doctors/dr-ahmed-elmansouri"
+      ]
+    },
+    "clear": "/ar/doctors",
+    "restored": [
+      "/ar/doctors/dr-ahmed-elmansouri",
+      "/ar/doctors/dr-sara-alkhatib",
+      "/ar/doctors/dr-khaled-nassar",
+      "/ar/doctors/dr-mona-abdelrahman"
+    ],
+    "article": {
+      "searchField": true,
+      "stillShowing": 0
+    },
+    "keyboard": [
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "en",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "q",
+        "outlined": true
+      },
+      {
+        "label": "department",
+        "outlined": true
+      },
+      {
+        "label": "specialty",
+        "outlined": true
+      },
+      {
+        "label": "branch",
+        "outlined": true
+      },
+      {
+        "label": "BUTTON",
+        "outlined": true
+      }
+    ]
+  },
+  {
+    "kind": "switch-language",
+    "locale": "ar",
+    "width": 360,
+    "matrix": [
+      {
+        "suffix": "/departments/cardiology",
+        "href": "/en/departments/cardiology",
+        "expected": "/en/departments/cardiology",
+        "arrived": "/en/departments/cardiology"
+      },
+      {
+        "suffix": "/doctors/dr-ahmed-elmansouri",
+        "href": "/en/doctors/dr-ahmed-elmansouri",
+        "expected": "/en/doctors/dr-ahmed-elmansouri",
+        "arrived": "/en/doctors/dr-ahmed-elmansouri"
+      },
+      {
+        "suffix": "/articles/preventive-heart-checkup-guide",
+        "href": "/en/articles/preventive-heart-checkup-guide",
+        "expected": "/en/articles/preventive-heart-checkup-guide",
+        "arrived": "/en/articles/preventive-heart-checkup-guide"
+      }
+    ],
+    "passed": true
+  },
+  {
+    "kind": "booking",
+    "locale": "ar",
+    "width": 360,
+    "passed": true,
+    "departmentLinkFound": true,
+    "departmentPrefilled": true,
+    "departmentDoctors": [
+      "dr-ahmed-elmansouri"
+    ],
+    "profileLinkFound": true,
+    "doctorPrefilled": true,
+    "channelMatchedConfiguration": true,
+    "blockedNotice": true,
+    "intercepted": false,
+    "missingPeriodBlocks": true,
+    "periodLocalized": null,
+    "appointmentNoContactFields": null,
+    "unavailableDepartment": null,
+    "rejected": true,
+    "saved": null
+  },
+  {
+    "kind": "channels",
+    "locale": "ar",
+    "width": 360,
+    "outcomes": [
+      {
+        "whatsapp": 0,
+        "telephone": 0,
+        "intercepted": 0,
+        "noAppointmentFields": true
+      },
+      {
+        "whatsapp": 0,
+        "telephone": 0,
+        "intercepted": 0,
+        "noAppointmentFields": true
+      }
+    ],
+    "expectsVerified": false,
+    "passed": true
+  },
+  {
+    "kind": "search",
+    "locale": "en",
+    "width": 360,
+    "casePassed": true,
+    "all": [
+      "/en/doctors/dr-ahmed-elmansouri",
+      "/en/doctors/dr-sara-alkhatib",
+      "/en/doctors/dr-khaled-nassar",
+      "/en/doctors/dr-mona-abdelrahman"
+    ],
+    "matched": [
+      "/en/doctors/dr-ahmed-elmansouri"
+    ],
+    "absent": [],
+    "emptyAnnounced": true,
+    "filters": [
+      "department",
+      "branch",
+      "specialty"
+    ],
+    "combined": {
+      "combination": "?department=cardiology&branch=main-branch",
+      "results": [
+        "/en/doctors/dr-ahmed-elmansouri"
+      ]
+    },
+    "clear": "/en/doctors",
+    "restored": [
+      "/en/doctors/dr-ahmed-elmansouri",
+      "/en/doctors/dr-sara-alkhatib",
+      "/en/doctors/dr-khaled-nassar",
+      "/en/doctors/dr-mona-abdelrahman"
+    ],
+    "article": {
+      "searchField": true,
+      "stillShowing": 0
+    },
+    "keyboard": [
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "ar",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "q",
+        "outlined": true
+      },
+      {
+        "label": "department",
+        "outlined": true
+      },
+      {
+        "label": "specialty",
+        "outlined": true
+      },
+      {
+        "label": "branch",
+        "outlined": true
+      },
+      {
+        "label": "BUTTON",
+        "outlined": true
+      }
+    ]
+  },
+  {
+    "kind": "switch-language",
+    "locale": "en",
+    "width": 360,
+    "matrix": [
+      {
+        "suffix": "/departments/cardiology",
+        "href": "/ar/departments/cardiology?languageSwitch=1",
+        "expected": "/ar/departments/cardiology",
+        "arrived": "/ar/departments/cardiology"
+      },
+      {
+        "suffix": "/doctors/dr-ahmed-elmansouri",
+        "href": "/ar/doctors/dr-ahmed-elmansouri?languageSwitch=1",
+        "expected": "/ar/doctors/dr-ahmed-elmansouri",
+        "arrived": "/ar/doctors/dr-ahmed-elmansouri"
+      },
+      {
+        "suffix": "/articles/preventive-heart-checkup-guide",
+        "href": "/ar/articles/preventive-heart-checkup-guide?languageSwitch=1",
+        "expected": "/ar/articles/preventive-heart-checkup-guide",
+        "arrived": "/ar/articles/preventive-heart-checkup-guide"
+      }
+    ],
+    "passed": true
+  },
+  {
+    "kind": "booking",
+    "locale": "en",
+    "width": 360,
+    "passed": true,
+    "departmentLinkFound": true,
+    "departmentPrefilled": true,
+    "departmentDoctors": [
+      "dr-ahmed-elmansouri"
+    ],
+    "profileLinkFound": true,
+    "doctorPrefilled": true,
+    "channelMatchedConfiguration": true,
+    "blockedNotice": true,
+    "intercepted": false,
+    "missingPeriodBlocks": true,
+    "periodLocalized": null,
+    "appointmentNoContactFields": null,
+    "unavailableDepartment": null,
+    "rejected": true,
+    "saved": null
+  },
+  {
+    "kind": "channels",
+    "locale": "en",
+    "width": 360,
+    "outcomes": [
+      {
+        "whatsapp": 0,
+        "telephone": 0,
+        "intercepted": 0,
+        "noAppointmentFields": true
+      },
+      {
+        "whatsapp": 0,
+        "telephone": 0,
+        "intercepted": 0,
+        "noAppointmentFields": true
+      }
+    ],
+    "expectsVerified": false,
+    "passed": true
+  },
+  {
+    "kind": "search",
+    "locale": "ar",
+    "width": 1440,
+    "casePassed": true,
+    "all": [
+      "/ar/doctors/dr-ahmed-elmansouri",
+      "/ar/doctors/dr-sara-alkhatib",
+      "/ar/doctors/dr-khaled-nassar",
+      "/ar/doctors/dr-mona-abdelrahman"
+    ],
+    "matched": [
+      "/ar/doctors/dr-ahmed-elmansouri"
+    ],
+    "absent": [],
+    "emptyAnnounced": true,
+    "filters": [
+      "department",
+      "branch",
+      "specialty"
+    ],
+    "combined": {
+      "combination": "?department=cardiology&branch=main-branch",
+      "results": [
+        "/ar/doctors/dr-ahmed-elmansouri"
+      ]
+    },
+    "clear": "/ar/doctors",
+    "restored": [
+      "/ar/doctors/dr-ahmed-elmansouri",
+      "/ar/doctors/dr-sara-alkhatib",
+      "/ar/doctors/dr-khaled-nassar",
+      "/ar/doctors/dr-mona-abdelrahman"
+    ],
+    "article": {
+      "searchField": true,
+      "stillShowing": 0
+    },
+    "keyboard": [
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "en",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "q",
+        "outlined": true
+      },
+      {
+        "label": "department",
+        "outlined": true
+      },
+      {
+        "label": "specialty",
+        "outlined": true
+      },
+      {
+        "label": "branch",
+        "outlined": true
+      },
+      {
+        "label": "BUTTON",
+        "outlined": true
+      }
+    ]
+  },
+  {
+    "kind": "switch-language",
+    "locale": "ar",
+    "width": 1440,
+    "matrix": [
+      {
+        "suffix": "/departments/cardiology",
+        "href": "/en/departments/cardiology",
+        "expected": "/en/departments/cardiology",
+        "arrived": "/en/departments/cardiology"
+      },
+      {
+        "suffix": "/doctors/dr-ahmed-elmansouri",
+        "href": "/en/doctors/dr-ahmed-elmansouri",
+        "expected": "/en/doctors/dr-ahmed-elmansouri",
+        "arrived": "/en/doctors/dr-ahmed-elmansouri"
+      },
+      {
+        "suffix": "/articles/preventive-heart-checkup-guide",
+        "href": "/en/articles/preventive-heart-checkup-guide",
+        "expected": "/en/articles/preventive-heart-checkup-guide",
+        "arrived": "/en/articles/preventive-heart-checkup-guide"
+      }
+    ],
+    "passed": true
+  },
+  {
+    "kind": "booking",
+    "locale": "ar",
+    "width": 1440,
+    "passed": true,
+    "departmentLinkFound": true,
+    "departmentPrefilled": true,
+    "departmentDoctors": [
+      "dr-ahmed-elmansouri"
+    ],
+    "profileLinkFound": true,
+    "doctorPrefilled": true,
+    "channelMatchedConfiguration": true,
+    "blockedNotice": true,
+    "intercepted": false,
+    "missingPeriodBlocks": true,
+    "periodLocalized": null,
+    "appointmentNoContactFields": null,
+    "unavailableDepartment": null,
+    "rejected": true,
+    "saved": null
+  },
+  {
+    "kind": "channels",
+    "locale": "ar",
+    "width": 1440,
+    "outcomes": [
+      {
+        "whatsapp": 0,
+        "telephone": 0,
+        "intercepted": 0,
+        "noAppointmentFields": true
+      },
+      {
+        "whatsapp": 0,
+        "telephone": 0,
+        "intercepted": 0,
+        "noAppointmentFields": true
+      }
+    ],
+    "expectsVerified": false,
+    "passed": true
+  },
+  {
+    "kind": "search",
+    "locale": "en",
+    "width": 1440,
+    "casePassed": true,
+    "all": [
+      "/en/doctors/dr-ahmed-elmansouri",
+      "/en/doctors/dr-sara-alkhatib",
+      "/en/doctors/dr-khaled-nassar",
+      "/en/doctors/dr-mona-abdelrahman"
+    ],
+    "matched": [
+      "/en/doctors/dr-ahmed-elmansouri"
+    ],
+    "absent": [],
+    "emptyAnnounced": true,
+    "filters": [
+      "department",
+      "branch",
+      "specialty"
+    ],
+    "combined": {
+      "combination": "?department=cardiology&branch=main-branch",
+      "results": [
+        "/en/doctors/dr-ahmed-elmansouri"
+      ]
+    },
+    "clear": "/en/doctors",
+    "restored": [
+      "/en/doctors/dr-ahmed-elmansouri",
+      "/en/doctors/dr-sara-alkhatib",
+      "/en/doctors/dr-khaled-nassar",
+      "/en/doctors/dr-mona-abdelrahman"
+    ],
+    "article": {
+      "searchField": true,
+      "stillShowing": 0
+    },
+    "keyboard": [
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "ar",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "A",
+        "outlined": true
+      },
+      {
+        "label": "q",
+        "outlined": true
+      },
+      {
+        "label": "department",
+        "outlined": true
+      },
+      {
+        "label": "specialty",
+        "outlined": true
+      },
+      {
+        "label": "branch",
+        "outlined": true
+      },
+      {
+        "label": "BUTTON",
+        "outlined": true
+      }
+    ]
+  },
+  {
+    "kind": "switch-language",
+    "locale": "en",
+    "width": 1440,
+    "matrix": [
+      {
+        "suffix": "/departments/cardiology",
+        "href": "/ar/departments/cardiology?languageSwitch=1",
+        "expected": "/ar/departments/cardiology",
+        "arrived": "/ar/departments/cardiology"
+      },
+      {
+        "suffix": "/doctors/dr-ahmed-elmansouri",
+        "href": "/ar/doctors/dr-ahmed-elmansouri?languageSwitch=1",
+        "expected": "/ar/doctors/dr-ahmed-elmansouri",
+        "arrived": "/ar/doctors/dr-ahmed-elmansouri"
+      },
+      {
+        "suffix": "/articles/preventive-heart-checkup-guide",
+        "href": "/ar/articles/preventive-heart-checkup-guide?languageSwitch=1",
+        "expected": "/ar/articles/preventive-heart-checkup-guide",
+        "arrived": "/ar/articles/preventive-heart-checkup-guide"
+      }
+    ],
+    "passed": true
+  },
+  {
+    "kind": "booking",
+    "locale": "en",
+    "width": 1440,
+    "passed": true,
+    "departmentLinkFound": true,
+    "departmentPrefilled": true,
+    "departmentDoctors": [
+      "dr-ahmed-elmansouri"
+    ],
+    "profileLinkFound": true,
+    "doctorPrefilled": true,
+    "channelMatchedConfiguration": true,
+    "blockedNotice": true,
+    "intercepted": false,
+    "missingPeriodBlocks": true,
+    "periodLocalized": null,
+    "appointmentNoContactFields": null,
+    "unavailableDepartment": null,
+    "rejected": true,
+    "saved": null
+  },
+  {
+    "kind": "channels",
+    "locale": "en",
+    "width": 1440,
+    "outcomes": [
+      {
+        "whatsapp": 0,
+        "telephone": 0,
+        "intercepted": 0,
+        "noAppointmentFields": true
+      },
+      {
+        "whatsapp": 0,
+        "telephone": 0,
+        "intercepted": 0,
+        "noAppointmentFields": true
+      }
+    ],
+    "expectsVerified": false,
+    "passed": true
+  },
+  {
+    "kind": "performance-profile",
+    "width": 390,
+    "height": 844,
+    "latencyMs": 150,
+    "downloadBytesPerSecond": 200000,
+    "uploadBytesPerSecond": 93750,
+    "cpuSlowdown": 4,
+    "rounds": 3
+  },
+  {
+    "kind": "performance",
+    "locale": "ar",
+    "path": "/ar",
+    "round": 1,
+    "status": 200,
+    "lcpMs": 480,
+    "cls": 0,
+    "cdpTabEventMs": 16,
+    "navigationTtfbMs": 155
+  },
+  {
+    "kind": "performance",
+    "locale": "ar",
+    "path": "/ar",
+    "round": 2,
+    "status": 200,
+    "lcpMs": 432,
+    "cls": 0,
+    "cdpTabEventMs": 16,
+    "navigationTtfbMs": 155.39999997615814
+  },
+  {
+    "kind": "performance",
+    "locale": "ar",
+    "path": "/ar",
+    "round": 3,
+    "status": 200,
+    "lcpMs": 444,
+    "cls": 0,
+    "cdpTabEventMs": 16,
+    "navigationTtfbMs": 154.19999998807907
+  },
+  {
+    "kind": "performance",
+    "locale": "ar",
+    "path": "/ar/doctors",
+    "round": 1,
+    "status": 200,
+    "lcpMs": 448,
+    "cls": 0,
+    "cdpTabEventMs": 16,
+    "navigationTtfbMs": 153.9000000357628
+  },
+  {
+    "kind": "performance",
+    "locale": "ar",
+    "path": "/ar/doctors",
+    "round": 2,
+    "status": 200,
+    "lcpMs": 424,
+    "cls": 0,
+    "cdpTabEventMs": 16,
+    "navigationTtfbMs": 154.0999999642372
+  },
+  {
+    "kind": "performance",
+    "locale": "ar",
+    "path": "/ar/doctors",
+    "round": 3,
+    "status": 200,
+    "lcpMs": 444,
+    "cls": 0,
+    "cdpTabEventMs": null,
+    "navigationTtfbMs": 154
+  },
+  {
+    "kind": "performance",
+    "locale": "ar",
+    "path": "/ar/doctors/dr-ahmed-elmansouri",
+    "round": 1,
+    "status": 200,
+    "lcpMs": 436,
+    "cls": 0,
+    "cdpTabEventMs": null,
+    "navigationTtfbMs": 153.89999997615814
+  },
+  {
+    "kind": "performance",
+    "locale": "ar",
+    "path": "/ar/doctors/dr-ahmed-elmansouri",
+    "round": 2,
+    "status": 200,
+    "lcpMs": 416,
+    "cls": 0,
+    "cdpTabEventMs": 16,
+    "navigationTtfbMs": 154.20000004768372
+  },
+  {
+    "kind": "performance",
+    "locale": "ar",
+    "path": "/ar/doctors/dr-ahmed-elmansouri",
+    "round": 3,
+    "status": 200,
+    "lcpMs": 448,
+    "cls": 0,
+    "cdpTabEventMs": null,
+    "navigationTtfbMs": 154.39999997615814
+  },
+  {
+    "kind": "performance",
+    "locale": "ar",
+    "path": "/ar/booking",
+    "round": 1,
+    "status": 200,
+    "lcpMs": 444,
+    "cls": 0,
+    "cdpTabEventMs": null,
+    "navigationTtfbMs": 154.29999995231628
+  },
+  {
+    "kind": "performance",
+    "locale": "ar",
+    "path": "/ar/booking",
+    "round": 2,
+    "status": 200,
+    "lcpMs": 476,
+    "cls": 0,
+    "cdpTabEventMs": null,
+    "navigationTtfbMs": 155
+  },
+  {
+    "kind": "performance",
+    "locale": "ar",
+    "path": "/ar/booking",
+    "round": 3,
+    "status": 200,
+    "lcpMs": 424,
+    "cls": 0,
+    "cdpTabEventMs": 16,
+    "navigationTtfbMs": 153.89999997615814
+  },
+  {
+    "kind": "performance",
+    "locale": "ar",
+    "path": "/ar/contact",
+    "round": 1,
+    "status": 200,
+    "lcpMs": 456,
+    "cls": 0,
+    "cdpTabEventMs": null,
+    "navigationTtfbMs": 153.9000000357628
+  },
+  {
+    "kind": "performance",
+    "locale": "ar",
+    "path": "/ar/contact",
+    "round": 2,
+    "status": 200,
+    "lcpMs": 464,
+    "cls": 0,
+    "cdpTabEventMs": 16,
+    "navigationTtfbMs": 155.39999997615814
+  },
+  {
+    "kind": "performance",
+    "locale": "ar",
+    "path": "/ar/contact",
+    "round": 3,
+    "status": 200,
+    "lcpMs": 456,
+    "cls": 0,
+    "cdpTabEventMs": null,
+    "navigationTtfbMs": 154.19999998807907
+  },
+  {
+    "kind": "performance",
+    "locale": "ar",
+    "path": "/ar/emergency",
+    "round": 1,
+    "status": 200,
+    "lcpMs": 440,
+    "cls": 0,
+    "cdpTabEventMs": 16,
+    "navigationTtfbMs": 153.79999995231628
+  },
+  {
+    "kind": "performance",
+    "locale": "ar",
+    "path": "/ar/emergency",
+    "round": 2,
+    "status": 200,
+    "lcpMs": 444,
+    "cls": 0,
+    "cdpTabEventMs": 16,
+    "navigationTtfbMs": 154.5999999642372
+  },
+  {
+    "kind": "performance",
+    "locale": "ar",
+    "path": "/ar/emergency",
+    "round": 3,
+    "status": 200,
+    "lcpMs": 428,
+    "cls": 0,
+    "cdpTabEventMs": null,
+    "navigationTtfbMs": 154.19999998807907
+  },
+  {
+    "kind": "performance",
+    "locale": "en",
+    "path": "/en",
+    "round": 1,
+    "status": 200,
+    "lcpMs": 456,
+    "cls": 0,
+    "cdpTabEventMs": null,
+    "navigationTtfbMs": 154.19999998807907
+  },
+  {
+    "kind": "performance",
+    "locale": "en",
+    "path": "/en",
+    "round": 2,
+    "status": 200,
+    "lcpMs": 440,
+    "cls": 0,
+    "cdpTabEventMs": null,
+    "navigationTtfbMs": 154.30000001192093
+  },
+  {
+    "kind": "performance",
+    "locale": "en",
+    "path": "/en",
+    "round": 3,
+    "status": 200,
+    "lcpMs": 440,
+    "cls": 0,
+    "cdpTabEventMs": 16,
+    "navigationTtfbMs": 153
+  },
+  {
+    "kind": "performance",
+    "locale": "en",
+    "path": "/en/doctors",
+    "round": 1,
+    "status": 200,
+    "lcpMs": 452,
+    "cls": 0,
+    "cdpTabEventMs": null,
+    "navigationTtfbMs": 154.10000002384186
+  },
+  {
+    "kind": "performance",
+    "locale": "en",
+    "path": "/en/doctors",
+    "round": 2,
+    "status": 200,
+    "lcpMs": 440,
+    "cls": 0,
+    "cdpTabEventMs": null,
+    "navigationTtfbMs": 153.80000001192093
+  },
+  {
+    "kind": "performance",
+    "locale": "en",
+    "path": "/en/doctors",
+    "round": 3,
+    "status": 200,
+    "lcpMs": 432,
+    "cls": 0,
+    "cdpTabEventMs": null,
+    "navigationTtfbMs": 153.60000002384186
+  },
+  {
+    "kind": "performance",
+    "locale": "en",
+    "path": "/en/doctors/dr-ahmed-elmansouri",
+    "round": 1,
+    "status": 200,
+    "lcpMs": 452,
+    "cls": 0,
+    "cdpTabEventMs": null,
+    "navigationTtfbMs": 154.30000001192093
+  },
+  {
+    "kind": "performance",
+    "locale": "en",
+    "path": "/en/doctors/dr-ahmed-elmansouri",
+    "round": 2,
+    "status": 200,
+    "lcpMs": 476,
+    "cls": 0,
+    "cdpTabEventMs": 16,
+    "navigationTtfbMs": 153.9000000357628
+  },
+  {
+    "kind": "performance",
+    "locale": "en",
+    "path": "/en/doctors/dr-ahmed-elmansouri",
+    "round": 3,
+    "status": 200,
+    "lcpMs": 404,
+    "cls": 0,
+    "cdpTabEventMs": null,
+    "navigationTtfbMs": 154
+  },
+  {
+    "kind": "performance",
+    "locale": "en",
+    "path": "/en/booking",
+    "round": 1,
+    "status": 200,
+    "lcpMs": 460,
+    "cls": 0,
+    "cdpTabEventMs": 16,
+    "navigationTtfbMs": 155.0999999642372
+  },
+  {
+    "kind": "performance",
+    "locale": "en",
+    "path": "/en/booking",
+    "round": 2,
+    "status": 200,
+    "lcpMs": 432,
+    "cls": 0,
+    "cdpTabEventMs": null,
+    "navigationTtfbMs": 154.29999995231628
+  },
+  {
+    "kind": "performance",
+    "locale": "en",
+    "path": "/en/booking",
+    "round": 3,
+    "status": 200,
+    "lcpMs": 436,
+    "cls": 0,
+    "cdpTabEventMs": null,
+    "navigationTtfbMs": 154.39999997615814
+  },
+  {
+    "kind": "performance",
+    "locale": "en",
+    "path": "/en/contact",
+    "round": 1,
+    "status": 200,
+    "lcpMs": 440,
+    "cls": 0,
+    "cdpTabEventMs": 16,
+    "navigationTtfbMs": 154.89999997615814
+  },
+  {
+    "kind": "performance",
+    "locale": "en",
+    "path": "/en/contact",
+    "round": 2,
+    "status": 200,
+    "lcpMs": 436,
+    "cls": 0,
+    "cdpTabEventMs": 16,
+    "navigationTtfbMs": 159.60000002384186
+  },
+  {
+    "kind": "performance",
+    "locale": "en",
+    "path": "/en/contact",
+    "round": 3,
+    "status": 200,
+    "lcpMs": 440,
+    "cls": 0,
+    "cdpTabEventMs": null,
+    "navigationTtfbMs": 154.10000002384186
+  },
+  {
+    "kind": "performance",
+    "locale": "en",
+    "path": "/en/emergency",
+    "round": 1,
+    "status": 200,
+    "lcpMs": 452,
+    "cls": 0,
+    "cdpTabEventMs": 16,
+    "navigationTtfbMs": 154.5
+  },
+  {
+    "kind": "performance",
+    "locale": "en",
+    "path": "/en/emergency",
+    "round": 2,
+    "status": 200,
+    "lcpMs": 384,
+    "cls": 0,
+    "cdpTabEventMs": 16,
+    "navigationTtfbMs": 153.69999998807907
+  },
+  {
+    "kind": "performance",
+    "locale": "en",
+    "path": "/en/emergency",
+    "round": 3,
+    "status": 200,
+    "lcpMs": 416,
+    "cls": 0,
+    "cdpTabEventMs": 16,
+    "navigationTtfbMs": 153.70000004768372
+  },
+  {
+    "kind": "privacy-network",
+    "blockedExternalRequestOrigins": [],
+    "pagesWithUncaughtExceptions": {}
+  },
+  {
+    "kind": "summary",
+    "failedCases": 0
+  }
+]

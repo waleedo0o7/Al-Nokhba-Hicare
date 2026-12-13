@@ -1,0 +1,226 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+@source "../components/ui";
+@source "../app/(frontend)/[locale]/design-system";
+
+@theme inline {
+  --font-sans: var(--hc-font-sans);
+
+  /* Semantic brand & surface colors */
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-dark: var(--brand-dark);
+  --color-brand-secondary: var(--brand-secondary);
+  --color-brand-leaf: var(--brand-leaf);
+  --color-brand-light: var(--brand-light);
+  --color-brand-pale: var(--brand-pale);
+  --color-page-bg: var(--page-bg);
+  --color-surface: var(--surface);
+  --color-heading: var(--heading);
+  --color-body: var(--body);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-emergency: var(--emergency);
+
+  /* Primary scale */
+  --color-primary-50: var(--hc-primary-50);
+  --color-primary-100: var(--hc-primary-100);
+  --color-primary-200: var(--hc-primary-200);
+  --color-primary-300: var(--hc-primary-300);
+  --color-primary-400: var(--hc-primary-400);
+  --color-primary-500: var(--hc-primary-500);
+  --color-primary-600: var(--hc-primary-600);
+  --color-primary-700: var(--hc-primary-700);
+  --color-primary-800: var(--hc-primary-800);
+  --color-primary-900: var(--hc-primary-900);
+
+  /* Secondary scale */
+  --color-secondary-50: var(--hc-secondary-50);
+  --color-secondary-100: var(--hc-secondary-100);
+  --color-secondary-200: var(--hc-secondary-200);
+  --color-secondary-300: var(--hc-secondary-300);
+  --color-secondary-400: var(--hc-secondary-400);
+  --color-secondary-500: var(--hc-secondary-500);
+  --color-secondary-600: var(--hc-secondary-600);
+  --color-secondary-700: var(--hc-secondary-700);
+  --color-secondary-800: var(--hc-secondary-800);
+  --color-secondary-900: var(--hc-secondary-900);
+
+  /* Neutral scale */
+  --color-neutral-50: var(--hc-neutral-50);
+  --color-neutral-100: var(--hc-neutral-100);
+  --color-neutral-200: var(--hc-neutral-200);
+  --color-neutral-300: var(--hc-neutral-300);
+  --color-neutral-400: var(--hc-neutral-400);
+  --color-neutral-500: var(--hc-neutral-500);
+  --color-neutral-600: var(--hc-neutral-600);
+  --color-neutral-700: var(--hc-neutral-700);
+  --color-neutral-800: var(--hc-neutral-800);
+  --color-neutral-900: var(--hc-neutral-900);
+
+  /* Success scale */
+  --color-success-50: var(--hc-success-50);
+  --color-success-100: var(--hc-success-100);
+  --color-success-200: var(--hc-success-200);
+  --color-success-300: var(--hc-success-300);
+  --color-success-400: var(--hc-success-400);
+  --color-success-500: var(--hc-success-500);
+  --color-success-600: var(--hc-success-600);
+  --color-success-700: var(--hc-success-700);
+  --color-success-800: var(--hc-success-800);
+  --color-success-900: var(--hc-success-900);
+
+  /* Warning scale */
+  --color-warning-50: var(--hc-warning-50);
+  --color-warning-100: var(--hc-warning-100);
+  --color-warning-200: var(--hc-warning-200);
+  --color-warning-300: var(--hc-warning-300);
+  --color-warning-400: var(--hc-warning-400);
+  --color-warning-500: var(--hc-warning-500);
+  --color-warning-600: var(--hc-warning-600);
+  --color-warning-700: var(--hc-warning-700);
+  --color-warning-800: var(--hc-warning-800);
+  --color-warning-900: var(--hc-warning-900);
+
+  /* Danger / Emergency scale */
+  --color-danger-50: var(--hc-danger-50);
+  --color-danger-100: var(--hc-danger-100);
+  --color-danger-200: var(--hc-danger-200);
+  --color-danger-300: var(--hc-danger-300);
+  --color-danger-400: var(--hc-danger-400);
+  --color-danger-500: var(--hc-danger-500);
+  --color-danger-600: var(--hc-danger-600);
+  --color-danger-700: var(--hc-danger-700);
+  --color-danger-800: var(--hc-danger-800);
+  --color-danger-900: var(--hc-danger-900);
+
+  /* Radii */
+  --radius-sm: var(--hc-radius-sm);
+  --radius-md: var(--hc-radius-md);
+  --radius-lg: var(--hc-radius-lg);
+  --radius-xl: var(--hc-radius-xl);
+  --radius-card: var(--hc-radius-card);
+  --radius-pill: var(--hc-radius-pill);
+
+  /* Soft dark-teal shadows */
+  --shadow-soft: var(--hc-shadow-soft);
+  --shadow-card: var(--hc-shadow-card);
+  --shadow-elevated: var(--hc-shadow-elevated);
+  --shadow-focus: var(--hc-shadow-focus);
+
+  /* Skeleton shimmer animation */
+  --animate-hc-shimmer: hc-shimmer 1.6s ease-in-out infinite;
+}
+
+/* ==========================================================================
+   Phase 08 Isolation: Neutralize unlayered element/attribute rules from
+   temp-functional.css inside .hc-ds-root so @layer base & @layer utilities
+   control styling cleanly without modifying temp-functional.css or layout.tsx.
+   ========================================================================== */
+
+.hc-ds-root :is(
+  header,
+  footer,
+  section,
+  article,
+  nav ul,
+  nav ol,
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  p,
+  ul,
+  ol,
+  dl,
+  dt,
+  dd,
+  blockquote,
+  img,
+  a,
+  form,
+  label,
+  input,
+  select,
+  textarea,
+  button,
+  details,
+  summary,
+  fieldset,
+  legend,
+  output,
+  [role="status"],
+  [role="alert"],
+  [aria-invalid="true"]
+) {
+  all: revert-layer;
+}
+
+@layer base {
+  .hc-ds-root {
+    --hc-font-sans: var(--font-tajawal), "Tajawal", system-ui, sans-serif;
+    --font-sans: var(--font-tajawal), "Tajawal", system-ui, sans-serif;
+    font-family: var(--font-tajawal), "Tajawal", system-ui, sans-serif;
+    background-color: var(--hc-color-bg-page);
+    color: var(--hc-color-text-body);
+    overflow-x: clip;
+  }
+
+  .hc-ds-root :is(button, input, select, textarea) {
+    font-family: inherit;
+  }
+
+  .hc-ds-root
+    :is(
+      a,
+      button,
+      input,
+      select,
+      textarea,
+      summary,
+      [tabindex]
+    ):focus-visible {
+    outline: 2px solid var(--hc-color-secondary);
+    outline-offset: 2px;
+  }
+}
+
+@keyframes hc-shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@layer components {
+  .hc-shimmer {
+    background-image: linear-gradient(
+      90deg,
+      var(--hc-neutral-100) 0%,
+      var(--hc-primary-50) 40%,
+      var(--hc-neutral-100) 80%
+    );
+    background-size: 200% 100%;
+    animation: hc-shimmer 1.6s ease-in-out infinite;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hc-ds-root *,
+  .hc-ds-root *::before,
+  .hc-ds-root *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .hc-ds-root .hc-shimmer {
+    animation: none !important;
+    background-image: none !important;
+  }
+}
