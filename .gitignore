@@ -29,3 +29,8 @@ media/
 
 # Stage 07 synthetic test account credentials
 tests/stage07/.test-accounts.local.json
+
+# Local generated outputs & backups
+output/
+*.bundle
+local-screenshots/

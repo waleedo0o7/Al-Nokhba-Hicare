@@ -1,4 +1,8 @@
 @import "tailwindcss";
+@import "@fontsource/tajawal/400.css";
+@import "@fontsource/tajawal/500.css";
+@import "@fontsource/tajawal/700.css";
+@import "@fontsource/tajawal/800.css";
 @import "./tokens.css";
 
 @source "../components/ui";
@@ -160,9 +164,7 @@
 
 @layer base {
   .hc-ds-root {
-    --hc-font-sans: var(--font-tajawal), "Tajawal", system-ui, sans-serif;
-    --font-sans: var(--font-tajawal), "Tajawal", system-ui, sans-serif;
-    font-family: var(--font-tajawal), "Tajawal", system-ui, sans-serif;
+    font-family: var(--hc-font-sans);
     background-color: var(--hc-color-bg-page);
     color: var(--hc-color-text-body);
     overflow-x: clip;

@@ -14,6 +14,9 @@ export interface HeroSectionProps {
   imageUrl?: string;
 }
 
+const actionClassName =
+  "h-auto min-h-12 w-full min-w-0 max-w-full whitespace-normal wrap-anywhere px-3 py-2 text-center leading-tight sm:w-auto lg:min-h-14 lg:px-7";
+
 /**
  * Full-width homepage hero with layered medical wave geometry, logical two-column layout,
  * prominent dual CTAs, and an optional seamless full-bleed hero image.
@@ -40,7 +43,7 @@ export function HeroSection({
 
   return (
     <section
-      className={`relative flex min-h-[600px] items-center overflow-hidden bg-gradient-to-b from-brand-pale/70 via-white to-brand-light/50 pt-10 pb-24 lg:min-h-[clamp(560px,50vw,960px)] lg:pt-14 lg:pb-28 ${
+      className={`relative flex items-center overflow-hidden bg-gradient-to-b from-brand-pale/70 via-white to-brand-light/50 pt-6 pb-16 lg:h-[80vh] lg:[@media(max-height:45rem)]:min-h-min lg:pt-10 lg:pb-24 ${
         resolvedImageUrl ? "lg:bg-[#EAF7F8] lg:bg-none" : ""
       }`}
     >
@@ -52,7 +55,7 @@ export function HeroSection({
             fill
             priority
             sizes="100vw"
-            className="object-cover object-[left_bottom]"
+            className="object-cover object-[left_20%]"
           />
         </div>
       ) : null}
@@ -99,13 +102,13 @@ export function HeroSection({
         <div
           className={
             resolvedImageUrl
-              ? "flex flex-col gap-8 lg:block"
+              ? "flex flex-col gap-5 lg:block"
               : "grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12"
           }
         >
           <div
             className={
-              resolvedImageUrl ? "text-start lg:w-[50%]" : "text-start lg:col-span-6"
+              resolvedImageUrl ? "text-start lg:ml-auto lg:w-1/2" : "text-start lg:col-span-6"
             }
           >
             {showPreviewBadge ? (
@@ -116,7 +119,7 @@ export function HeroSection({
               </div>
             ) : null}
 
-            <h1 className="text-4xl font-extrabold leading-[1.2] text-heading sm:text-5xl lg:text-[56px]">
+            <h1 className="text-[2rem] font-extrabold leading-[1.2] text-balance text-heading sm:text-[2.75rem] lg:text-[clamp(2.5rem,4vw,3.5rem)]">
               {title}
             </h1>
 
@@ -124,7 +127,7 @@ export function HeroSection({
               aria-hidden="true"
               viewBox="0 0 180 14"
               fill="none"
-              className="mt-2.5 h-3.5 w-44 text-[#00A59B]"
+              className="mt-1.5 h-3 w-36 text-[#00A59B] lg:mt-2.5 lg:h-3.5 lg:w-44"
             >
               <path
                 d="M3 10.5C48 3.5 118 2.5 177 8.5"
@@ -134,17 +137,17 @@ export function HeroSection({
               />
             </svg>
 
-            <p className="mt-5 max-w-xl text-lg leading-[1.7] text-body/90 lg:text-[20px]">
+            <p className="mt-3 max-w-xl text-base leading-[1.65] text-body/90 sm:text-lg lg:mt-5 lg:text-[20px] lg:leading-[1.7]">
               {subtitle}
             </p>
 
-            <div className="mt-8 flex flex-wrap items-center gap-4">
+            <div className="mt-4 grid gap-2 sm:flex sm:flex-wrap sm:items-center sm:gap-4 lg:mt-8">
               <Button
                 size="lg"
                 tone="primary"
                 href={primaryCtaHref}
                 startIcon={<Calendar className="size-5" />}
-                className="h-[56px] px-7"
+                className={actionClassName}
               >
                 {primaryCtaLabel}
               </Button>
@@ -155,7 +158,7 @@ export function HeroSection({
                 tone="primary"
                 href={emergencyCtaHref}
                 startIcon={<Phone className="size-5" />}
-                className="h-[56px] bg-white/85 px-7"
+                className={`${actionClassName} bg-white/85`}
               >
                 {emergencyCtaLabel}
               </Button>
@@ -164,14 +167,14 @@ export function HeroSection({
 
           {resolvedImageUrl ? (
             <div className="lg:hidden">
-              <div className="relative aspect-video w-full overflow-hidden rounded-lg shadow-card">
+              <div className="relative aspect-video w-full overflow-hidden rounded-lg shadow-card sm:max-h-72">
                 <Image
                   src={resolvedImageUrl}
                   alt={heroImageAlt}
                   fill
                   priority
                   sizes="100vw"
-                  className="object-cover object-top"
+                  className="object-cover object-top sm:object-[left_20%]"
                 />
               </div>
             </div>

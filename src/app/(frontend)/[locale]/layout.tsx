@@ -3,7 +3,6 @@ import { notFound } from "next/navigation";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { getDepartments, getSiteSettings } from "@/lib/cms";
-import { tajawal } from "@/lib/fonts";
 import { getDictionary, getDirection, isValidLocale } from "@/lib/i18n";
 import "@/styles/design-system.css";
 
@@ -56,7 +55,7 @@ export default async function LocaleLayout({
   }));
 
   return (
-    <html lang={locale} dir={dir} className={`${tajawal.variable} ${tajawal.className}`}>
+    <html lang={locale} dir={dir}>
       <body className="hc-ds-root flex min-h-screen flex-col bg-page-bg text-body antialiased">
         <SiteHeader
           locale={locale}
